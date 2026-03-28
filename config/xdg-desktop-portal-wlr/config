@@ -1,0 +1,5 @@
+[wlr]
+# Esto le dice al portal que uses SwayFX
+output_name = DP-3
+# Configuración recomendada para aplicaciones como Electron (Discord, Slack)
+settings = screencopy.xml

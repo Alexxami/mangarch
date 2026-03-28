@@ -1,0 +1,11 @@
+{
+    "discordBranch": "canary",
+    "minimizeToTray": true,
+    "arRPC": true,
+    "splashColor": "rgb(217, 210, 254)",
+    "splashBackground": "rgb(30, 27, 40)",
+    "spellCheckLanguages": [
+        "es",
+        "es-ES"
+    ]
+}

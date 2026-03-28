@@ -1,0 +1,103 @@
+// -*- mode: jsonc -*-
+{
+    "layer": "top",
+    "position": "right",
+    "width": 24,
+    "height": "100%",
+    "margin-top": 14,
+    "margin-bottom": 14,
+    "margin-right": 14,
+    
+    // Fondo transparente en la barra principal
+    "gtk-layer-shell": true,
+
+    "modules-left": [
+        "custom/menu",
+        "custom/noti",
+        "ext/workspaces"
+    ],
+    "modules-center": [
+        "clock"
+    ],
+    "modules-right": [
+        "pulseaudio/slider",
+        "pulseaudio",
+        "tray",
+        "network",
+        "custom/powermenu"
+    ],
+    
+    // ... resto de tu configuración sin cambios
+    "pulseaudio/slider": {
+        "min": 0,
+        "max": 150,
+        "orientation": "vertical",
+        "width": 18,
+    },
+
+    "custom/noti": {
+      "format": "󰂚 ",
+      "on-click": "swaync-client -op",
+      "tooltip": false
+    },
+    "custom/menu": {
+        "format": "󰣇 ",
+        "on-click": "bash ~/.config/rofi/launchers/type-7/launcher.sh",
+        "tooltip": false
+    },
+
+    "custom/powermenu": {
+        "format": "⏼ ",
+        "on-click": "bash ~/.config/rofi/powermenu/type-6/powermenu.sh",
+        "tooltip": false
+    },
+
+    "ext/workspaces": {
+    "format": "{icon}",
+    "ignore-hidden": true,
+    "on-click": "activate",
+    "on-click-right": "deactivate",
+    "sort-by-id": true,
+     "format-icons": {
+        "active": "<span color='#D79921'></span>",
+        "default": "<span color='#FBF1C7'></span>",
+        "urgent": "<span color='#CC241D'></span>",
+        "empty": "<span color='#504945'></span>"
+    }
+  },
+    "tray": {
+        "spacing": 10
+    },
+    "clock": {
+        "format": "{:%H\n%M}",
+        "tooltip": false,
+        "rotate": 0,
+        "on-click": "~/.config/waybar/scripts/popup-calendar.sh --popup"
+    },
+
+    "network": {
+        "format-wifi": "   ",
+        "format-ethernet": "󰈁",
+        "tooltip-format": "",
+        "format-linked": "",
+        "format-disconnected": "⚠"
+    },
+    "pulseaudio": {
+        "format": "{icon} ",
+        "format-bluetooth": "{icon}",
+        "format-bluetooth-muted": " {icon}",
+        "format-muted": "",
+        "format-source": "",
+        "format-source-muted": "",
+        "format-icons": {
+            "headphone": "",
+            "hands-free": "",
+            "headset": "",
+            "phone": "",
+            "portable": "",
+            "car": "",
+            "default": ["", "", ""]
+        },
+        "on-click": "pavucontrol"
+    }
+}

@@ -1,0 +1,24 @@
+* {
+    background:                     #2a2734;
+    background-alt:                 #363342;
+    foreground:                     #eeebff;
+    foreground-alt:                 #a4a1b5;
+    selected:                       #9a86fd;
+    selected-foreground:            #eeebff;
+    urgent:                         #ffad5c;
+    urgent-foreground:              #2a2734;
+    active:                         #8a75f5;
+    active-foreground:              #eeebff;
+    border:                         #ffad5c;
+    separator:                      #6c6783;
+    prompt:                         #ffad5c;
+    prompt-foreground:              #2a2734;
+    entry:                          #ffcc99;
+    entry-foreground:               #2a2734;
+    message:                        #ffb870;
+    message-foreground:             #2a2734;
+    alternate:                      #545167;
+    alternate-foreground:           #eeebff;
+    highlight:                      #ffa142;
+    highlight-foreground:           #2a2734;
+}

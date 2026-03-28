@@ -1,0 +1,282 @@
+@define-color cc-bg #FBF1C7;
+@define-color noti-text-color #3C3836;
+@define-color noti-border-color #D79921;
+@define-color noti-bg #FDF4DC;
+@define-color noti-bg-hover #EBDBB2;
+@define-color noti-close-bg #D79921;
+@define-color noti-close-bg-hover #B57614;
+@define-color bg-selected #D79921;
+@define-color accent-color #D79921;
+@define-color shadow-color rgba(0, 0, 0, 0.1);
+
+* {
+    font-family: "Source Sans Pro", "Segoe UI", "Noto Sans", sans-serif;
+    font-size: 13px;
+    color: #3C3836;
+}
+
+.notification-row {
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.notification-row:focus,
+.notification-row:hover {
+    background: rgba(0, 0, 0, 0.02);
+}
+
+.notification {
+    border-radius: 16px;
+    margin: 8px 12px;
+    padding: 0;
+    background: @noti-bg;
+    box-shadow: 0 2px 8px @shadow-color;
+    transition: all 0.2s ease;
+}
+
+.notification:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px @shadow-color;
+}
+
+.critical {
+    background: #FBF1C7;
+    padding: 0;
+    border-radius: 16px;
+    border-left: 4px solid #CC241D;
+}
+
+.notification-content {
+    background: transparent;
+    padding: 12px;
+    border-radius: 16px;
+}
+
+.close-button {
+    background: @noti-close-bg;
+    color: #FBF1C7;
+    text-shadow: none;
+    padding: 0;
+    border-radius: 50%;
+    margin-top: 8px;
+    margin-right: 12px;
+    box-shadow: none;
+    border: none;
+    min-width: 26px;
+    min-height: 26px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.close-button:hover {
+    background: @noti-close-bg-hover;
+    transform: scale(1.05);
+    box-shadow: 0 2px 4px @shadow-color;
+}
+
+.close-button:active {
+    transform: scale(0.95);
+}
+
+.notification-default-action,
+.notification-action {
+    padding: 8px 12px;
+    margin: 0;
+    box-shadow: none;
+    background: transparent;
+    border: 1px solid @noti-border-color;
+    color: @noti-text-color;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.notification-default-action:hover,
+.notification-action:hover {
+    background: @noti-border-color;
+    color: #FBF1C7;
+}
+
+.notification-default-action {
+    border-radius: 12px;
+    margin-top: 4px;
+}
+
+.notification-default-action:not(:only-child) {
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+    margin-bottom: 0;
+}
+
+.notification-action {
+    border-radius: 0px;
+    border-top: none;
+    border-right: none;
+}
+
+.notification-action:first-child {
+    border-bottom-left-radius: 12px;
+}
+
+.notification-action:last-child {
+    border-bottom-right-radius: 12px;
+    border-right: 1px solid @noti-border-color;
+}
+
+.image {
+    border-radius: 12px;
+    margin-right: 8px;
+}
+
+.body-image {
+    margin-top: 8px;
+    background-color: transparent;
+    border-radius: 12px;
+}
+
+.summary {
+    color: @noti-text-color;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.time {
+    color: #7C6F64;
+    font-size: 11px;
+    margin-right: 18px;
+}
+
+.body {
+    background: transparent;
+    color: #7C6F64;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.top-action-title {
+    color: @noti-text-color;
+    font-weight: 600;
+    font-size: 14px;
+    text-shadow: none;
+}
+
+.control-center-clear-all {
+    color: @noti-text-color;
+    text-shadow: none;
+    background: transparent;
+    border: 1px solid @noti-border-color;
+    box-shadow: none;
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.control-center-clear-all:hover {
+    background: @noti-border-color;
+    color: #FBF1C7;
+}
+
+.control-center-dnd {
+    border-radius: 20px;
+    background: @noti-bg;
+    border: 1px solid @noti-border-color;
+    box-shadow: none;
+    padding: 6px;
+    transition: all 0.2s ease;
+}
+
+.control-center-dnd:checked {
+    background: @bg-selected;
+    border-color: @bg-selected;
+}
+
+.control-center-dnd slider {
+    background: #FBF1C7;
+    border-radius: 20px;
+    min-width: 18px;
+    min-height: 18px;
+    margin: 2px;
+    transition: all 0.2s ease;
+}
+
+.control-center-dnd slider:hover {
+    background: @noti-close-bg-hover;
+    transform: scale(1.1);
+}
+
+.control-center {
+    background: @cc-bg;
+    border: 1px solid @noti-border-color;
+    border-radius: 20px;
+    margin-right: 16px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    box-shadow: 0 8px 24px @shadow-color;
+    backdrop-filter: blur(0px);
+}
+
+.control-center > box {
+    padding: 12px;
+    background: transparent;
+    border-radius: 20px;
+}
+
+.control-center-list {
+    background: transparent;
+    padding: 4px;
+}
+
+.control-center-list-placeholder {
+    opacity: 0.6;
+}
+
+.floating-notifications {
+    background: transparent;
+}
+
+.blank-window {
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(4px);
+}
+
+/* Mejoras para el header del control center */
+.control-center .title {
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+/* Scrollbar personalizada */
+.control-center-list scrollbar {
+    background: transparent;
+}
+
+.control-center-list scrollbar slider {
+    background: @noti-border-color;
+    border-radius: 10px;
+    min-width: 6px;
+    min-height: 40px;
+}
+
+.control-center-list scrollbar slider:hover {
+    background: @noti-close-bg-hover;
+}
+
+/* Estilo para notificaciones agrupadas */
+.notification-group {
+    margin: 4px 0;
+    border-radius: 16px;
+    background: transparent;
+}
+
+.notification-group-header {
+    padding: 8px 12px;
+    font-weight: 600;
+    font-size: 12px;
+    color: @noti-text-color;
+    background: rgba(0, 0, 0, 0.02);
+    border-radius: 12px;
+    margin-bottom: 4px;
+}
